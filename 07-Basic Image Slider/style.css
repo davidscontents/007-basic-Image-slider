@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    position: relative;
+    background-color: #3C467B;
+    color: #6E8CFB;
+    text-align: center;
+    font-family: sans-serif, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    position: absolute;
+    top: auto;
+    left: auto;
+}
+
+.slide-wrapper {
+    margin-top: 20px;
+}
+
+h1 {
+    font-size: 2.6rem;
+}
+
+img {
+    background-size: contain;
+    width: 720px;
+    height: 480px;
+    border-radius: 10px;
+}
+
+.slide-image {
+    display: none;
+}
+
+.show {
+    display: block;
+}
+
+.fadein {
+    display: block;
+    animation: fadein 1s ease-in-out 0s 1 normal forwards;
+}
+
+@keyframes fadein {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.image-number {
+    position: absolute;
+    top: 15%;
+    left: 3%;
+    color: white;
+}
+
+.caption {
+    position: absolute;
+    bottom: 4%;
+    left: 46.5%;
+    font-size: 1.2rem;
+    color: white;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 50%;
+    border-style: none;
+    font-size: 1rem;
+    color: #6E8CFB;
+    top: 50%;
+}
+
+button:active {
+    color: black;
+}
+
+.pre {
+    position: absolute;
+    left: 3%;
+}
+.next {
+    position: absolute;
+    right: 3%;
+}
+
+@media (max-width: 740px) {
+    img {
+        width: 95%;
+        height: 95%;
+    }
+
+    .image-number {
+        top: 25%;
+        left: 5%;
+    }
+}
